@@ -157,7 +157,7 @@
     
     <!-- Flow line 4 -->
     <path d="M 600 210 Q 730 230 860 200 Q 990 170 1120 200" stroke-dasharray="25,15">
-      <animate attributeName="stroke-dashoffset" from="0" to "-850" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" from="0" to="-850" dur="9s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.3;0.6;0.3" dur="4.5s" repeatCount="indefinite"/>
     </path>
   </g>
